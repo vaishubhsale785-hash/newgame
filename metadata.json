@@ -1,0 +1,5 @@
+{
+  "name": "Telegram Mini App Core",
+  "description": "A full-stack Telegram Mini App with referral system, bonuses, and withdrawal management.",
+  "requestFramePermissions": []
+}
